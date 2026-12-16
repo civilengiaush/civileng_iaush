@@ -5,10 +5,96 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>انجمن علمی مهندسی عمران | دانشگاه آزاد اسلامی شیراز</title>
   <link rel="icon" type="image/jpeg" href="logo.jpeg">
+      <!-- پیش‌نمایش رسمی در شبکه‌های اجتماعی (تلگرام، ایتا، بله، واتساپ) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fa_IR">
+    <meta property="og:title" content="انجمن علمی مهندسی عمران | دانشگاه آزاد اسلامی شیراز">
+    <meta property="og:description" content="درگاه رسمی ارتباطی، دوره‌ها، کارگاه‌ها و اطلاعیه‌های انجمن علمی مهندسی عمران">
+    <meta property="og:image" content="https://civilengiaush.github.io/civileng_iaush/logo.jpeg">
+    <meta property="og:url" content="https://civilengiaush.github.io/civileng_iaush/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700&display=swap" rel="stylesheet">
   <style>
+        /* دکمه‌های کپی لینک و نمایش QR */
+    .tools-container {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin: 25px 0 10px;
+      flex-wrap: wrap;
+    }
+
+    .tool-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      font-size: 14px;
+      font-family: inherit;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      background: rgba(255, 255, 255, 0.08);
+      color: #fff;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .tool-btn:hover {
+      background: rgba(255, 255, 255, 0.18);
+      transform: translateY(-2px);
+      border-color: rgba(255, 255, 255, 0.3);
+    }
+
+    .qr-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.7);
+      backdrop-filter: blur(6px);
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+      padding: 20px;
+    }
+
+    .qr-modal.active {
+      display: flex;
+    }
+
+    .qr-card {
+      background: #1e2430;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      padding: 24px;
+      border-radius: 20px;
+      text-align: center;
+      max-width: 320px;
+      width: 100%;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+    }
+
+    .qr-card img {
+      width: 200px;
+      height: 200px;
+      object-fit: contain;
+      border-radius: 12px;
+      background: #fff;
+      padding: 10px;
+      margin: 15px 0;
+    }
+
+    .qr-close-btn {
+      margin-top: 10px;
+      background: #ef4444;
+      color: #fff;
+      border: none;
+      padding: 8px 20px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 13px;
+    }
+
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: 'Vazirmatn', sans-serif;

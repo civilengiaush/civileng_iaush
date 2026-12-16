@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>انجمن علمی مهندسی عمران | دانشگاه آزاد شیراز</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+    body {
+      background-color: #f3f4f6;
+      color: #1f2937;
+      display: flex;
+      justify-content: center;
+      padding: 24px 16px;
+    }
+    .container {
+      width: 100%;
+      max-width: 440px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    /* هدر و پروفایل */
+    .profile-card {
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 24px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+    .avatar {
+      width: 84px;
+      height: 84px;
+      background: #e5e7eb;
+      border-radius: 50%;
+      margin: 0 auto 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      border: 3px solid #2563eb;
+    }
+    .profile-title {
+      font-size: 19px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #111827;
+    }
+    .profile-subtitle {
+      font-size: 14px;
+      color: #6b7280;
+      line-height: 1.5;
+    }
+    /* دکمه‌های دوتایی */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .btn-quick {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px;
+      border-radius: 14px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+      transition: transform 0.15s ease;
+    }
+    .btn-quick:active {
+      transform: scale(0.98);
+    }
+    .btn-telegram {
+      background-color: #229ED9;
+      color: white;
+    }
+    .btn-whatsapp {
+      background-color: #25D366;
+      color: white;
+    }
+    /* دکمه‌های تمام‌عرض */
+    .link-card {
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-decoration: none;
+      color: #1f2937;
+      font-weight: 600;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+      border: 1px solid #e5e7eb;
+      transition: all 0.2s ease;
+    }
+    .link-card:hover {
+      background: #f9fafb;
+      border-color: #2563eb;
+    }
+    /* کارت آدرس و موقعیت */
+    .info-card {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 18px 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+      border: 1px solid #e5e7eb;
+      font-size: 13.5px;
+      line-height: 1.7;
+      color: #4b5563;
+    }
+    .info-card strong {
+      display: block;
+      color: #111827;
+      margin-bottom: 4px;
+      font-size: 14px;
+    }
+    .footer {
+      text-align: center;
+      font-size: 12px;
+      color: #9ca3af;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- بخش معرفی و پروفایل -->
+    <div class="profile-card">
+      <div class="avatar">🏗️</div>
+      <h1 class="profile-title">انجمن علمی مهندسی عمران</h1>
+      <p class="profile-subtitle">دانشگاه آزاد اسلامی واحد شیراز<br>دانشکده مهندسی ۲</p>
+    </div>
+
+    <!-- دکمه‌های سریع تلگرام و واتساپ -->
+    <div class="grid-2">
+      <a href="https://t.me/your_telegram" target="_blank" class="btn-quick btn-telegram">
+        کانال تلگرام
+      </a>
+      <a href="https://wa.me/your_number" target="_blank" class="btn-quick btn-whatsapp">
+        گروه واتساپ
+      </a>
+    </div>
+
+    <!-- لینک‌های مهم دیگر -->
+    <a href="#" class="link-card">
+      <span>پیج اینستاگرام انجمن</span>
+      <span>←</span>
+    </a>
+
+    <a href="#" class="link-card">
+      <span>فرم عضویت در انجمن</span>
+      <span>←</span>
+    </a>
+
+    <a href="#" class="link-card">
+      <span>اطلاعیه‌ها و جزوات درسی</span>
+      <span>←</span>
+    </a>
+
+    <!-- بخش نشانی و دفتر انجمن -->
+    <div class="info-card">
+      <strong>📍 دفتر انجمن:</strong>
+      شیراز، دانشگاه آزاد اسلامی واحد شیراز، دانشکده مهندسی ۲، طبقه همکف، اتاق انجمن علمی عمران.
+    </div>
+
+    <div class="footer">
+      انجمن علمی مهندسی عمران شیراز
+    </div>
+  </div>
+
+</body>
+</html>

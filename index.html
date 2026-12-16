@@ -11,35 +11,35 @@
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: 'Vazirmatn', sans-serif;
-      background: #f1f5f9;
+      background: #f8fafc;
       color: #0f172a;
       display: flex;
       justify-content: center;
-      padding: 24px 16px;
+      padding: 32px 16px;
       min-height: 100vh;
     }
     .card {
       width: 100%;
       max-width: 440px;
       background: #ffffff;
-      border-radius: 24px;
-      padding: 28px 20px;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+      border-radius: 28px;
+      padding: 32px 22px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.04);
       border: 1px solid #e2e8f0;
       text-align: center;
     }
     .logo-img {
-      width: 90px;
-      height: 90px;
+      width: 96px;
+      height: 96px;
       border-radius: 50%;
       object-fit: cover;
-      border: 3px solid #2563eb;
-      margin: 0 auto 14px;
+      border: 3px solid #3b82f6;
+      margin: 0 auto 16px;
       display: block;
-      box-shadow: 0 4px 10px rgba(37, 99, 235, 0.2);
+      box-shadow: 0 4px 12px rgba(59, 130, 246, 0.2);
     }
     h1 {
-      font-size: 19px;
+      font-size: 20px;
       font-weight: 700;
       color: #1e293b;
       margin-bottom: 6px;
@@ -50,9 +50,9 @@
       color: #2563eb;
       font-size: 13px;
       font-weight: 600;
-      padding: 4px 12px;
+      padding: 5px 14px;
       border-radius: 999px;
-      margin-bottom: 20px;
+      margin-bottom: 24px;
     }
     .links-group {
       display: flex;
@@ -64,29 +64,46 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 14px 18px;
-      border-radius: 14px;
+      padding: 15px 18px;
+      border-radius: 16px;
       text-decoration: none;
       font-size: 14px;
       font-weight: 600;
       transition: all 0.2s ease;
-      border: 1px solid transparent;
+      border: 1px solid #f1f5f9;
+      background: #ffffff;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.02);
     }
     .btn:hover {
       transform: translateY(-2px);
-      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.06);
+      border-color: #cbd5e1;
     }
     .btn-icon-text {
       display: flex;
       align-items: center;
       gap: 12px;
     }
-    .btn-telegram { background: #e0f2fe; color: #0284c7; }
-    .btn-eitaa { background: #ffedd5; color: #ea580c; }
-    .btn-bale-ch { background: #dcfce7; color: #16a34a; }
-    .btn-bale-gp { background: #f0fdf4; color: #15803d; border-color: #bbf7d0; }
-    .btn-instagram { background: #fce7f3; color: #db2777; }
+    .brand-icon {
+      width: 24px;
+      height: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+    }
+    .arrow {
+      color: #94a3b8;
+      font-size: 14px;
+    }
     
+    /* رنگ‌بندی ملایم و مینیمال برای دکمه‌ها */
+    .btn-telegram { border-right: 4px solid #0284c7; }
+    .btn-eitaa { border-right: 4px solid #ea580c; }
+    .btn-bale-ch { border-right: 4px solid #16a34a; }
+    .btn-bale-gp { border-right: 4px solid #22c55e; }
+    .btn-instagram { border-right: 4px solid #db2777; }
+
     .address-card {
       background: #f8fafc;
       border: 1px solid #e2e8f0;
@@ -120,46 +137,46 @@
       <!-- کانال تلگرام -->
       <a href="https://t.me/civileng_iaush" target="_blank" class="btn btn-telegram">
         <div class="btn-icon-text">
-          <span>📢</span>
+          <span class="brand-icon">🔵</span>
           <span>کانال تلگرام انجمن</span>
         </div>
-        <span>←</span>
+        <span class="arrow">←</span>
       </a>
 
       <!-- کانال ایتا -->
       <a href="https://eitaa.com/Civileng_iaush" target="_blank" class="btn btn-eitaa">
         <div class="btn-icon-text">
-          <span>🔶</span>
+          <span class="brand-icon">🟠</span>
           <span>کانال ایتا انجمن</span>
         </div>
-        <span>←</span>
+        <span class="arrow">←</span>
       </a>
 
       <!-- کانال بله -->
       <a href="https://ble.ir/civileng_iaush" target="_blank" class="btn btn-bale-ch">
         <div class="btn-icon-text">
-          <span>🟢</span>
+          <span class="brand-icon">🟢</span>
           <span>کانال بله انجمن</span>
         </div>
-        <span>←</span>
+        <span class="arrow">←</span>
       </a>
 
       <!-- گروه گفتگوی بله -->
       <a href="https://ble.ir/civileng_iau_sh" target="_blank" class="btn btn-bale-gp">
         <div class="btn-icon-text">
-          <span>💬</span>
+          <span class="brand-icon">💬</span>
           <span>گروه گفتگوی دانشجویان (بله)</span>
         </div>
-        <span>←</span>
+        <span class="arrow">←</span>
       </a>
 
       <!-- صفحه اینستاگرام -->
       <a href="https://instagram.com/civileng_iaush" target="_blank" class="btn btn-instagram">
         <div class="btn-icon-text">
-          <span>📷</span>
+          <span class="brand-icon">📸</span>
           <span>صفحه اینستاگرام انجمن</span>
         </div>
-        <span>←</span>
+        <span class="arrow">←</span>
       </a>
     </div>
 
